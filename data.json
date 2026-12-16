@@ -1,0 +1,21 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Asha",
+      "age": 20,
+      "courses": [
+        "Python"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "Python",
+      "students": [
+        1
+      ]
+    }
+  ]
+}
