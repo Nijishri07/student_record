@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records Manager</title>
+    <link rel="stylesheet" href="css/task2-style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Records Manager</h1>
+        <nav>
+            <a href="task2.html">Home</a>
+            <a href="#students">Students</a>
+            <a href="#add-student">Add Student</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to Student Records</h2>
+            <p>Manage student information easily.</p>
+        </section>
+
+        <section id="add-student">
+            <h2>Add New Student</h2>
+
+            <form>
+                <label>Student ID:</label>
+                <input type="text" placeholder="Enter Student ID">
+
+                <label>Student Name:</label>
+                <input type="text" placeholder="Enter Student Name">
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter Email">
+
+                <label>Course:</label>
+                <input type="text" placeholder="Enter Course">
+
+                <button type="button">Add Student</button>
+            </form>
+        </section>
+
+        <section id="students">
+            <h2>Student Details</h2>
+
+            <table>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Course</th>
+                </tr>
+
+                <tr>
+                    <td>STU001</td>
+                    <td>Ananya Kumar</td>
+                    <td>ananya@example.com</td>
+                    <td>Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td>STU002</td>
+                    <td>Rahul Das</td>
+                    <td>rahul@example.com</td>
+                    <td>Cyber Security</td>
+                </tr>
+
+                <tr>
+                    <td>STU003</td>
+                    <td>Meera S</td>
+                    <td>meera@example.com</td>
+                    <td>Data Science</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student Records Manager | Week 2 Assignment</p>
+    </footer>
+
+</body>
+</html>

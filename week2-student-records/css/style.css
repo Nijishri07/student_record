@@ -1,0 +1,8 @@
+/* Custom styles for the Week 2 Student Records Manager */
+body { background-color: #f7f9fc; color: #202938; }
+.hero { background: linear-gradient(120deg, #eef5ff, #ffffff); }
+.card { border: 0; }
+.form-panel { max-width: 680px; background: #fff; padding: 2rem; border-radius: 1rem; box-shadow: 0 0.25rem 1.25rem rgba(20, 40, 80, 0.08); }
+.table-responsive { border: 1px solid #e5eaf1; }
+footer { background: #fff; }
+@media (max-width: 576px) { .form-panel { padding: 1.25rem; } }

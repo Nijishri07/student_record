@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>View Students | Student Records</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary"><div class="container"><a class="navbar-brand fw-bold" href="index.html">Student Records</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="view-students.html">View Students</a></li><li class="nav-item"><a class="nav-link" href="add-student.html">Add Student</a></li></ul></div></div></nav>
+<main class="container py-5">
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4"><div><h1 class="h2 mb-1">Student Records</h1><p class="text-secondary mb-0">Example records for the Week 2 interface.</p></div><a class="btn btn-primary" href="add-student.html">+ Add Student</a></div>
+  <div class="table-responsive bg-white rounded shadow-sm">
+    <table class="table table-striped table-hover align-middle mb-0">
+      <thead class="table-primary"><tr><th scope="col">Student ID</th><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Course</th><th scope="col">Actions</th></tr></thead>
+      <tbody>
+        <tr><td>STU001</td><td>Ananya Kumar</td><td>ananya@example.com</td><td>Computer Science</td><td><a class="btn btn-sm btn-outline-primary" href="edit-student.html">Edit</a> <a class="btn btn-sm btn-outline-danger" href="delete-student.html">Delete</a></td></tr>
+        <tr><td>STU002</td><td>Rahul Das</td><td>rahul@example.com</td><td>Cyber Security</td><td><a class="btn btn-sm btn-outline-primary" href="edit-student.html">Edit</a> <a class="btn btn-sm btn-outline-danger" href="delete-student.html">Delete</a></td></tr>
+        <tr><td>STU003</td><td>Meera S</td><td>meera@example.com</td><td>Data Science</td><td><a class="btn btn-sm btn-outline-primary" href="edit-student.html">Edit</a> <a class="btn btn-sm btn-outline-danger" href="delete-student.html">Delete</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small text-secondary mt-3">The names and records above are fictional sample data.</p>
+</main>
+<footer class="border-top py-4"><div class="container text-center text-secondary small">Student Records Manager • Week 2 Practice Project</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>

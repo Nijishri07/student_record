@@ -1,0 +1,13 @@
+# Python files / virtual environments (if Week 1 files are later added)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
